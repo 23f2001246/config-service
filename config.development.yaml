@@ -1,0 +1,3 @@
+port: 8323
+workers: 4
+log_level: info
